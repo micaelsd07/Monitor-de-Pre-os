@@ -17,9 +17,9 @@ from config import PRODUCTS, DEFAULT_ALERT_LIMITS
 # ---------------------------------------------------------------------------
 
 PRECOS_BASE: dict[str, float] = {
-    'SSD Kingston A400 480GB':               249.90,
-    'Monitor LG UltraGear 27GN750':         1799.00,
-    'RTX 4060 Ti 16GB':                     3499.00,
+    'Apple iPhone 17 Pro Max (256 GB) - Laranja cósmico' : 9881.00,
+    'Monitor LG UltraGear 27GN750': 1799.00,
+    'RTX 4060 Ti 16GB': 3499.00,
     'Memória RAM Corsair Vengeance 16GB DDR5': 479.90,
 }
 

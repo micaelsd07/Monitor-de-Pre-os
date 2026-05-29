@@ -64,9 +64,9 @@ DEFAULT_HEADERS: dict[str, str] = {
 
 PRODUCTS: list[dict] = [
     {
-        'nome':           'SSD Kingston A400 480GB',
-        'url':            'https://www.amazon.com.br/...',
-        'site':           'amazon',
+        'nome':           'Apple iPhone 17 Pro Max (256 GB) - Laranja cósmico',
+        'url':            'https://www.amazon.com.br/Apple-iPhone-17-Pro-Max/dp/B0FQHGM3B1/?_encoding=UTF8&pd_rd_w=RFTzk&content-id=amzn1.sym.9d4cd3f8-955c-4000-9b8a-43f9dce62737%3Aamzn1.symc.050ea944-f1cf-4610-b462-3b604f2f4082&pf_rd_p=9d4cd3f8-955c-4000-9b8a-43f9dce62737&pf_rd_r=7E58YJTQ45DFVFC800V3&pd_rd_wg=8gEEz&pd_rd_r=4be8c3e9-3dea-44bb-a2f4-03ca119ace38&ref_=pd_hp_d_btf_ci_mcx_mr_ca_id_hp_d&th=1',
+        'site':           'Amazon',
         'categoria':      'Armazenamento',
         'seletor_preco':  'span.a-price-whole',
         'seletor_nome':   '#productTitle',
@@ -80,5 +80,5 @@ PRODUCTS: list[dict] = [
 # ---------------------------------------------------------------------------
 
 DEFAULT_ALERT_LIMITS: dict[str, float] = {
-    'SSD Kingston A400 480GB': 200.00,
+    'Apple iPhone 17 Pro Max (256 GB) - Laranja cósmico': 9881.00,
 }
